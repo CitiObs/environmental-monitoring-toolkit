@@ -54,6 +54,7 @@ Making citizen collected data more accessible and transparent to non-experts inv
 
 ## Useful resources
 
+* [CitiObs Data Assistant](https://citiobs-dataassistant.nilu.no/): an example of making air quality data accessible to non-experts. Users ask questions in plain language and get answers with charts, maps and cited sources. The answers show whether values are raw, corrected or modelled, include uncertainty where it is available, and have a feedback button. Read more in [How to explore air quality data by asking questions in plain language?](../data-integration/how-to-explore-data-in-plain-language.md).
 * [ECSA WG Storytelling and other arts](https://www.ecsa.ngo/working-groups/storytelling-and-other-arts/): The purpose of this working group is to explore and gain knowledge and confidence in the way stories are an ally in science communication, specifically in Citizen Science.
 * Storytelling with Data: Storytelling with Data is a website and book by Cole Nussbaumer Knaflic, offering practical tips and resources on how to visualize data effectively and tell compelling stories with data. Website: [Storytelling with Data](http://www.storytellingwithdata.com/)
 * The Open Knowledge Foundation: The Open Knowledge Foundation provides resources on open data and data visualization. Their guides offer practical advice on making data accessible and understandable to various audiences. Website: [Open Knowledge Foundation](https://okfn.org/)
@@ -66,4 +67,5 @@ Making citizen collected data more accessible and transparent to non-experts inv
 * [What are the main aspects you need to consider when managing citizen collected data?](what-are-the-main-aspects-you-need-to-consider-when-managing-citizen-collected-data.md)
 * [What is data quality? How can we increase data quality in citizen gathered data?](what-is-data-quality-how-can-we-increase-data-quality-in-citizen-gathered-data.md)
 * [How can I analyse and visualize my data?](how-can-i-analyse-and-visualize-my-data.md)
+* [How to explore air quality data by asking questions in plain language?](../data-integration/how-to-explore-data-in-plain-language.md)
 * [How to promote involvement and participation in environmental monitoring to minimize data gaps?](../community/how-to-promote-involvement-and-participation-in-environmental-monitoring-to-minimize-data-gaps.md)

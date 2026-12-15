@@ -46,6 +46,7 @@
   * [How to generate Decision Ready Information based on Analysis Ready Data?](data-integration/how-generate-dri-from-ard.md)
   * [How to add a real-time alerting system on the web? Using SensorThings API and WebSub](data-integration/how-to-add-a-real-time-alerting-system-on-the-web.md)
   * [How to add a data visualization to support decision?](data-integration/how-to-add-visual-support-system.md)
+  * [How to explore air quality data by asking questions in plain language?](data-integration/how-to-explore-data-in-plain-language.md)
 * [Community](community/README.md)
   * [How to address the lack of confidence in the use of sensor technology?](community/how-to-address-the-lack-of-confidence-in-the-use-of-sensor-technology.md)
   * [How to promote involvement and participation in environmental monitoring to minimize data gaps?](community/how-to-promote-involvement-and-participation-in-environmental-monitoring-to-minimize-data-gaps.md)
