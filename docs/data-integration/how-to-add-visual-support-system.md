@@ -33,4 +33,5 @@ The data visualized in the DSS is managed, controlled, and enhanced by another c
 ## You might also be interested in
 
 * [How to centralize access to Analysis Ready Data?](how-centralize-access-ard.md)
+* [How to explore air quality data by asking questions in plain language?](how-to-explore-data-in-plain-language.md)
 * [What to consider for increasing interoperability among sensor data infrastructures?](../data-platforms/what-to-consider-for-increasing-interoperability-among-sensor-data-infrastructures.md)

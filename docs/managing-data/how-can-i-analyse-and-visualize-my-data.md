@@ -62,6 +62,7 @@ Technical tools should be tailored to their specific purpose and should avoid un
 
 <figure><img src="../.gitbook/assets/orange-basic.png" alt=""><figcaption><p>Orange data tools</p></figcaption></figure>
 
+* [CitiObs Data Assistant](https://citiobs-dataassistant.nilu.no/): ask questions about air quality data in plain language and get answers with charts, maps, tables and cited sources. It uses the quality-controlled FILTER data (2018–2023), daily 1 km PM2.5 maps and live observations from VirtualAir. Figures can be downloaded as CSV. Read more in [How to explore air quality data by asking questions in plain language?](../data-integration/how-to-explore-data-in-plain-language.md).
 * [Python](https://www.python.org/) and [R](https://www.r-project.org/) libraries: there are several libraries for analysing data in python. In CitiObs we have done some libraries for accessing data and provided examples for analysing data in python/R.
   * STAplus-Python-Client: [https://github.com/securedimensions/STAplus-Python-Client](https://github.com/securedimensions/STAplus-Python-Client)
   * Smart Citizen Connector [https://github.com/fablabbcn/smartcitizen-connector/](https://github.com/fablabbcn/smartcitizen-connector/)
@@ -85,3 +86,4 @@ Examples for TAPIS can be found in the [recipes section of the help](https://tap
 * [What is data quality? How can we increase data quality in citizen gathered data?](what-is-data-quality-how-can-we-increase-data-quality-in-citizen-gathered-data.md)
 * [How to make data accessible to non-experts in a clear and understandable format?](how-to-make-data-accessible-to-non-experts-in-a-clear-and-understandable-format.md)
 * [How to add a data visualization to support decision?](../data-integration/how-to-add-visual-support-system.md)
+* [How to explore air quality data by asking questions in plain language?](../data-integration/how-to-explore-data-in-plain-language.md)

@@ -22,6 +22,8 @@ However, VirtualAir responses still provides only observations where the sensors
 
 In other to facilitate the decision making process, data needs an easy way to be visualized and presented to the final user. This is the mission of the Decision Support System that presents the observations (Virtual Air) and the maps (MapAir, DRI) in a context (a.k.a. with other information) and allow extraction of insights for communities, researchers, and local authorities. Built with a user-centered approach, it’s designed to be intuitive, accessible, and practical. Through maps and charts, users can explore air quality and other environmental data down to individual sensor readings. The tool benefits for the flexibility of SensorThings API standard to request the exact amount of data necessary for the user. You can read more about it in [How to add a data visualization to support decision?](how-to-add-visual-support-system.md). Note that information supports decisions alongside local knowledge, other evidence and the responsibilities of decision-makers.
 
+For users without technical knowledge, the CitiObs Data Assistant offers another way to explore the same data. Users ask questions in plain language, and an AI agent answers from the quality-controlled sensor data (FILTER), the air quality maps and the live observations from VirtualAir, with charts, maps and cited sources. You can read more about it in [How to explore air quality data by asking questions in plain language?](how-to-explore-data-in-plain-language.md).
+
 ![Architecture diagram to transform raw data that into Decision Ready Information](../.gitbook/assets/ArchitectureRAWtoDRI.png)
 
 | Stage                            | What happens?                                                                                      | Tool or standard described                     |
@@ -32,6 +34,7 @@ In other to facilitate the decision making process, data needs an easy way to be
 | **4. Connect data sources**      | Users can query validated sensor data through a common access point.                               | **VirtualAir**                                 |
 | **5. Generate maps**             | Observations are processed into estimated pollution surfaces, including locations between sensors. | **MapAir, Decision Ready Information, S-MESH** |
 | **6. Explore and interpret**     | Users examine observations, maps and contextual information.                                       | **Decision Support System (DSS)**              |
+| **7. Ask in plain language**     | Users ask questions and get answers built from the data, with charts, maps and cited sources.      | **CitiObs Data Assistant**                     |
 
 ### Terminology Explained
 
@@ -44,3 +47,4 @@ In other to facilitate the decision making process, data needs an easy way to be
 * [How to generate Decision Ready Information for Analysis Ready Data?](how-generate-dri-from-ard.md)
 * [How to add a real-time alerting system on the web?](how-to-add-a-real-time-alerting-system-on-the-web.md)
 * [How to add a data visualization to support decision?](how-to-add-visual-support-system.md)
+* [How to explore air quality data by asking questions in plain language?](how-to-explore-data-in-plain-language.md)
